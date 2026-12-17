@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adedokun David Maxwell · Digital Marketing</title>
+<meta name="claude:search" content="Personal portfolio website of Adedokun David Maxwell, a digital marketer in Lagos working with health, food and cosmetics brands. Warm grey editorial design with a large typed headline, project cards, case studies, writing, facilitation and certifications. Similar in layout to a product marketer's personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ecebe6;--bar:#f1f0ec;--fg:#1a1a18;--mute:#6f6d66;--line:#d6d4cc;--card:#f8f5f1;--chip:#e6e4dd;--btn:#141412;--btnfg:#f4f2ec;--acc:#2f6f5e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#121311;--bar:#171815;--fg:#f0eee7;--mute:#9c9a92;--line:#2b2c28;--card:#1b1c19;--chip:#222320;--btn:#f0eee7;--btnfg:#141412;--acc:#79c3ad;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121311;--bar:#171815;--fg:#f0eee7;--mute:#9c9a92;--line:#2b2c28;--card:#1b1c19;--chip:#222320;--btn:#f0eee7;--btnfg:#141412;--acc:#79c3ad;color-scheme:dark}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 Manrope,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.bar{background:var(--bar);position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}
+.nav{max-width:1000px;margin:0 auto;padding:0 22px;height:56px;display:flex;align-items:center;justify-content:space-between;font-size:13px}
+.nav .l{display:flex;gap:22px;overflow-x:auto;white-space:nowrap}
+.nav .l a{text-decoration:none;color:var(--mute);position:relative;padding:4px 0}
+.nav .l a.on{color:var(--fg)}.nav .l a.on:after{content:"";position:absolute;left:50%;bottom:-6px;width:3px;height:3px;border-radius:50%;background:var(--acc)}
+.nav .r{display:flex;gap:10px;align-items:center;margin-left:16px}
+.ic{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:var(--mute);font:700 11px Manrope,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.ic:hover{color:var(--fg)}
+.w{max-width:1000px;margin:0 auto;padding:0 22px}
+.view{display:none}.view.on{display:block}
+h1{font-size:clamp(34px,6.4vw,70px);line-height:1.07;letter-spacing:-.035em;font-weight:700;margin:96px 0 34px;max-width:900px}
+.caret{display:inline-block;width:2px;height:.9em;background:var(--fg);vertical-align:-.08em;margin-left:3px;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}
+.chips i,.cert i{font-style:normal;font-size:12.5px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:6px 15px}
+.btns{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.btn{background:var(--btn);color:var(--btnfg);padding:13px 22px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none}
+.lnk{font-size:13px;font-weight:500;text-decoration:none}
+.eyebrow{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+h2{font-size:30px;letter-spacing:-.02em;margin:0;font-weight:700}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin:100px 0 38px}
+.head a{font-size:12px;text-decoration:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:34px 30px}
+.card{background:var(--card);border:1px solid var(--fg);border-radius:10px;overflow:hidden}
+.card.big{grid-column:1/-1}
+.cv{height:200px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:30px;letter-spacing:-.03em;padding:20px;text-align:center}
+.big .cv{height:340px;font-size:42px}
+.cb{padding:16px 20px 18px}
+.cb small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.cb h3{margin:4px 0 6px;font-size:20px;letter-spacing:-.01em}
+.cb p{margin:0 0 10px;font-size:13px;color:var(--mute);max-width:520px}
+details summary{cursor:pointer;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] summary{color:var(--fg)}
+.det{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px}
+.det h4{margin:12px 0 2px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.det p{margin:0 0 6px;color:var(--fg);font-size:13.5px}
+.sl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.sl div{background:var(--fg);color:var(--bg);border-radius:8px;padding:10px;font-size:12px;font-weight:600;line-height:1.35;min-height:92px}
+.sl div.t{background:var(--acc);color:#fff}.sl small{display:block;font-weight:400;opacity:.8;margin-top:4px;font-size:11px;letter-spacing:0;text-transform:none;color:inherit}
+.m{background:var(--chip);border-radius:10px 10px 10px 2px;padding:9px 12px;margin:6px 0;font-size:13px}
+.m b{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.cert{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;margin:44px 0}
+.mq div{display:inline-block;padding:14px 0;font-size:38px;font-weight:800;letter-spacing:-.03em;color:var(--line);animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.page h1{font-size:44px;margin:60px 0 10px}
+.sub{color:var(--mute);max-width:560px;margin:0 0 20px}
+.ab{display:grid;grid-template-columns:225px 1fr;gap:46px;margin-top:40px}
+.ph{width:225px;height:280px;border-radius:10px;background:linear-gradient(160deg,#b98d5f,#6b4a2b);color:#f6e8d6;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:800;letter-spacing:-.04em}
+.ab p{margin:0 0 20px;font-size:14.5px;line-height:1.85}
+.sk{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:12px;color:var(--mute)}
+.sk span{color:var(--fg);margin-right:10px}
+.row{display:flex;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row:first-of-type{border-top:1px solid var(--line)}
+.row h3{margin:0 0 3px;font-size:17px}.row p{margin:0;color:var(--mute);font-size:13.5px}.row span{font-size:12px;color:var(--mute);white-space:nowrap}
+footer{margin-top:110px;border-top:1px solid var(--line)}
+.f{max-width:1000px;margin:0 auto;padding:44px 22px 30px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;font-size:12px}
+.f b{font-size:14px;display:block;margin-bottom:8px}.f a{display:block;color:var(--mute);text-decoration:none;margin:5px 0}
+.f .k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.cp{max-width:1000px;margin:0 auto;padding:16px 22px 28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.big .cv{height:220px;font-size:30px}h1{margin-top:56px}.ab{grid-template-columns:1fr}.ph{width:100%;max-width:260px}.f{grid-template-columns:1fr 1fr}.sl{grid-template-columns:repeat(2,1fr)}.row{flex-direction:column;gap:4px}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="nav">
+<div class="l"><a href="#home" data-n="home">/home</a><a href="#projects" data-n="projects">/projects</a><a href="#about" data-n="about">/about</a><a href="#writing" data-n="writing">/writing</a><a href="#speaking" data-n="speaking">/speaking</a><a href="#lets-talk" data-n="lets-talk">/let’s-talk</a></div>
+<div class="r"><button class="ic" id="th" aria-label="Toggle theme">◐</button><a class="ic" href="https://www.linkedin.com/in/david-adedokun-6a6255255" aria-label="LinkedIn">in</a><a class="ic" href="https://github.com/maxxyy1" aria-label="GitHub">gh</a></div>
+</div></div>
+
+<main>
+<!-- HOME -->
+<section class="view on" id="v-home"><div class="w">
+<h1>Maxwell turns confusing health and regulation topics into outreach that wins customers.<span class="caret"></span></h1>
+<div class="chips"><i>MaxReg Consulting</i><i>SDG HERO</i><i>LiveWell</i><i>TRI Inspire</i><i>Dataraflow</i></div>
+<div class="btns"><a class="btn" href="#lets-talk">You have a project? Let’s talk ↗</a><a class="lnk" href="#projects">See my work →</a></div>
+
+<div class="head"><div><p class="eyebrow">Work · 2025–present</p><h2>Featured projects</h2></div><a href="#projects">All projects ↗</a></div>
+<div class="grid" id="home-grid"></div>
+
+<div class="head" style="margin-top:110px"><div><p class="eyebrow">Continuous learning</p><h2>Certifications</h2></div><a href="#about">See all on About ↗</a></div>
+<div class="cert"><i>Digital Marketing · HubSpot Academy, 2026</i><i>Digital Marketing Bootcamp · Microtech Africa (in progress)</i><i>Google Data Analytics · Coursera</i><i>Data Analyst in Python · DataCamp</i><i>Project Management Essentials · DisasterReady</i><i>Peace Studies · UNESCO</i></div>
+</div></section>
+
+<!-- PROJECTS -->
+<section class="view" id="v-projects"><div class="w page">
+<p class="eyebrow" style="margin-top:70px">Portfolio · 2025 / present</p><h1 style="margin-top:0">Work</h1>
+<p class="sub">A focused look at the outreach, content and community work I have done across health, food, education and public health.</p>
+</div>
+<div class="mq"><div>MaxReg · SDG HERO · LiveWell · TRI Inspire · Dataraflow · MaxReg · SDG HERO · LiveWell · TRI Inspire · Dataraflow · </div></div>
+<div class="w"><div class="grid" id="all-grid"></div></div></section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about"><div class="w page">
+<div class="ab"><div class="ph">ADM</div><div>
+<p>You can call me Maxwell. I trained as a pharmacologist, and I am finishing an MPH in Epidemiology. That background taught me to ask what is actually going on before I suggest anything, and it turned out to be useful in marketing.</p>
+<p>Today I run MaxReg Consulting, where I help food, cosmetics and supplement businesses get through NAFDAC registration. I find my own clients through Instagram, WhatsApp, phone and email, and I have signed paying clients that way. My job is to explain a confusing process clearly, then follow up until people act.</p>
+<p>Before that I worked in an EdTech startup creating marketing content and handling customer service, delivered Sustainable Development Goals sessions to over 3,000 students across 10 Lagos secondary schools, and designed health education sessions in local languages for market traders, youth groups and faith communities.</p>
+<p>I also work with data. I use Excel, Tableau, SQL and Python to see what is working, and I publish a weekly write-up on Medium. I care less about posts that look good and more about work that gets replies. If you need someone who understands health products and can reach real customers, <a href="#lets-talk">let us talk</a>.</p>
+</div></div>
+<div class="sk"><span>.skills</span><br><br><span>Outreach and follow-up</span>·<span>Content creation</span>·<span>Social media (X, Instagram, WhatsApp)</span>·<span>Campaign planning</span>·<span>Data and reporting</span></div>
+<div class="cert" style="margin-top:34px"><i>Digital Marketing · HubSpot Academy, 2026</i><i>Digital Marketing Bootcamp · Microtech Africa (in progress)</i><i>Google Data Analytics · Coursera</i><i>Data Analyst in Python · DataCamp</i><i>Project Management Essentials · DisasterReady</i><i>Peace Studies · UNESCO</i></div>
+</div></section>
+
+<!-- WRITING -->
+<section class="view" id="v-writing"><div class="w page">
+<p class="eyebrow" style="margin-top:70px">Writing</p><h1 style="margin-top:0">I explain things in plain language</h1>
+<p class="sub">A weekly write-up on Medium, built from my own data projects.</p>
+<div style="margin-top:30px">
+<div class="row"><div><h3>Closing the vaccination gap in Nigeria</h3><p>A research proposal using NDHS 2023-24 data on children aged 12 to 23 months.</p></div><span>2026</span></div>
+<div class="row"><div><h3>UK milk and cream trade data</h3><p>Cleaning trade data and what the charts showed.</p></div><span>2026</span></div>
+<div class="row"><div><h3>Weather in six cities, and GDP against life expectancy</h3><p>Including the rainfall column that turned out to be all zeros.</p></div><span>2026</span></div>
+</div></div></section>
+
+<!-- SPEAKING -->
+<section class="view" id="v-speaking"><div class="w page">
+<p class="eyebrow" style="margin-top:70px">Speaking and facilitation</p><h1 style="margin-top:0">Talking to real audiences</h1>
+<p class="sub">Sessions I have designed or delivered for students and communities.</p>
+<div style="margin-top:30px">
+<div class="row"><div><h3>SDG HERO Initiative</h3><p>Game-based Sustainable Development Goals sessions as part of a team that reached 3,000+ students across 10 secondary schools in Lagos. I also promoted the programme on X.</p></div><span>2025</span></div>
+<div class="row"><div><h3>LiveWell Initiative</h3><p>Health education sessions and materials in local languages for market traders, youth groups and faith communities, including an outreach that reached 300+ residents.</p></div><span>2026</span></div>
+</div></div></section>
+
+<!-- LET'S TALK -->
+<section class="view" id="v-lets-talk"><div class="w page">
+<p class="eyebrow" style="margin-top:70px">Contact</p><h1 style="margin-top:0">Let’s talk</h1>
+<p class="sub">If you need outreach, content or reporting for a health or regulated-products brand, send me a message.</p>
+<div style="margin-top:26px"><a class="btn" href="mailto:davidadedokun100@gmail.com">davidadedokun100@gmail.com ↗</a></div>
+<p style="margin-top:24px;color:var(--mute)">+2349013114036 · Lagos, Nigeria</p>
+</div></section>
+</main>
+
+<footer>
+<div class="f"><div><b>Adedokun David Maxwell</b><a href="#home" style="color:var(--acc)">Digital Marketing, Lagos.</a><a href="mailto:davidadedokun100@gmail.com">davidadedokun100@gmail.com</a></div>
+<div><div class="k">Site</div><a href="#home">/home</a><a href="#about">/about</a><a href="#projects">/projects</a><a href="#writing">/writing</a><a href="#speaking">/speaking</a></div>
+<div><div class="k">Elsewhere</div><a href="https://www.linkedin.com/in/david-adedokun-6a6255255">LinkedIn</a><a href="https://github.com/maxxyy1">GitHub</a><a href="https://maxxyy1-portfolio.netlify.app">Data portfolio</a></div></div>
+<div class="cp"><span>© 2026 Adedokun David Maxwell. All rights reserved.</span><span>Lagos, Nigeria</span></div>
+</footer>
+
+<script>
+var P=[
+{c:"#0d3b39",t:"MaxReg",k:"Case study · Outreach",n:"MaxReg Consulting outreach",d:"Winning clients for a NAFDAC consultancy on Instagram and WhatsApp.",big:1,
+h:"<h4>The problem</h4><p>Many small food and cosmetics brands in Nigeria find NAFDAC registration confusing and keep putting it off. My consultancy needed clients, and I needed a way to reach those owners directly.</p><h4>What I did</h4><p>Looked for brands that needed registration. Wrote the opening messages, discovery questions and follow-ups myself, and reached owners on Instagram, WhatsApp, phone and email.</p><h4>The result</h4><p>5 paying clients from outreach. I kept each one through the full registration process, including renewals.</p><h4>What I took from it</h4><p>I ask about the owner’s problem before I mention a service, and I follow up instead of sending one message and stopping. I keep what gets replies and change what does not.</p>"},
+{c:"#0e7c7b",t:"5 steps",k:"Sample · Instagram",n:"NAFDAC registration carousel",d:"A six-slide carousel explaining registration in plain language. Concept work.",
+h:"<div class='sl'><div class='t'>NAFDAC registration in 5 steps<small>Swipe.</small></div><div>1. Know your category<small>Food, cosmetic, supplement or drug?</small></div><div>2. Get your business in order<small>Registered business and a suitable facility.</small></div><div>3. Prepare your dossier<small>Details, label, lab analysis, SOPs.</small></div><div>4. Submit and follow up<small>Apply on NAPAMS and answer queries fast.</small></div><div class='t'>5. Renew on time<small>Set a reminder so it never lapses.</small></div></div>"},
+{c:"#1f7a4d",t:"WhatsApp",k:"Sample · Messaging",n:"Follow-up sequence",d:"Four messages over two weeks for new leads. Concept work.",
+h:"<div class='m'><b>Day 1</b>Hi [Name], I came across [Brand] on Instagram. Are your products registered with NAFDAC yet? I can send you a short checklist if that would help.</div><div class='m'><b>Day 3</b>Here is the checklist I mentioned. It covers the five things that most often hold up an application. Do any look unfamiliar?</div><div class='m'><b>Day 7</b>Quick question: what is the biggest thing stopping you from registering, time, cost or paperwork?</div><div class='m'><b>Day 14</b>I won’t keep messaging you. If you would like a free 15-minute call, reply “call” and I will send times.</div>"},
+{c:"#2b2f3a",t:"4 weeks",k:"Sample · Planning",n:"Instagram content calendar",d:"A four-week plan for a regulatory consultancy. Concept work.",
+h:"<h4>Week 1 · Basics</h4><p>What NAFDAC registration is, five documents every dossier needs, a myth-versus-fact video, why I started MaxReg.</p><h4>Week 2 · Mistakes</h4><p>Three mistakes that delay registration, label errors, a Q&amp;A in stories, renewal reminders.</p><h4>Week 3 · Process</h4><p>How registration works start to finish, what a good SOP looks like, behind the scenes, a checklist download.</p><h4>Week 4 · Proof and offer</h4><p>Client types I help, before and after of a messy dossier, a free 15-minute call offer, month recap.</p>"},
+{c:"#7a4b1e",t:"SDG HERO",k:"Community · Education",n:"SDG HERO sessions",d:"Game-based SDG sessions for students, plus promotion on X.",
+h:"<h4>What I did</h4><p>Coordinated and delivered sessions as part of a team that reached 3,000+ students across 10 secondary schools in Lagos. Worked with administrators and teachers to agree schedules, collected feedback to improve later sessions, and spread the word about the programme on X.</p>"}
+];
+function card(p){return "<div class='card"+(p.big?" big":"")+"'><div class='cv' style='background:"+p.c+"'>"+p.t+"</div><div class='cb'><small>"+p.k+"</small><h3>"+p.n+"</h3><p>"+p.d+"</p><details><summary>View case study</summary><div class='det'>"+p.h+"</div></details></div></div>"}
+document.getElementById("home-grid").innerHTML=P.slice(0,3).map(card).join("");
+document.getElementById("all-grid").innerHTML=P.map(card).join("");
+var V=["home","projects","about","writing","speaking","lets-talk"];
+function show(){var h=(location.hash||"#home").slice(1);if(V.indexOf(h)<0)h="home";
+V.forEach(function(v){document.getElementById("v-"+v).classList.toggle("on",v===h)});
+document.querySelectorAll(".nav .l a").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-n")===h)});window.scrollTo(0,0)}
+window.addEventListener("hashchange",show);show();
+document.getElementById("th").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches);r.setAttribute("data-theme",d?"light":"dark")};
+</script>
+</body>
+</html>
